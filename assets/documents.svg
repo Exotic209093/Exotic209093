@@ -1,7 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
-<rect width="144" height="144" rx="30" fill="#211d45"/>
-<g transform="rotate(-13 72 72)"><rect x="39" y="28" width="66" height="88" rx="7" fill="#9978ef"/></g>
-<path fill="#ffe9c9" d="M49 30h43l20 20v65H49z"/><path fill="#ff9b79" d="M92 30v20h20Z"/>
-<path stroke="#503a79" stroke-width="6" d="M60 54h21M60 69h40M60 82h28"/>
-<circle cx="103" cy="103" r="19" fill="#f57475"/><path fill="none" stroke="#fff1ce" stroke-width="5" d="m93 103 7 7 12-14"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title">
+<title id="title">Open Documents · Generate a PDF from any Salesforce record. · Read the setup guide</title>
+<style>
+  text {font-family:Arial,Helvetica,sans-serif}
+  @media (prefers-reduced-motion: no-preference) {
+    #paper { animation: float 4s ease-in-out infinite alternate }
+    @keyframes float { to { transform: translateY(-9px) rotate(3deg) } }
+  }
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".5">
+    <stop stop-color="#13152f"/><stop offset=".46" stop-color="#201c43"/><stop offset="1" stop-color="#8d466a"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="960" height="220" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="960" height="220" fill="url(#sky)"/>
+  <path fill="#fff5dc" d="M557 38l1 5 5 1-5 1-1 5-1-5-5-1 5-1zM912 25l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  <path stroke="#ffebd8" stroke-linecap="round" stroke-width="2.5" d="M603 22h.1m55 13h.1m126 4h.1m61-18h.1m41 56h.1m-306 35h.1m-71 65h.1"/>
+  <circle cx="738" cy="121" r="130" fill="#ff9484" opacity=".12"/>
+  <circle cx="738" cy="121" r="104" fill="#ffac83" opacity=".15"/>
+  <path fill="none" stroke="#fdb695" stroke-dasharray="5 7" stroke-width="2" d="M487 202Q633 184 590 132C557 91 530 191 652 154T913 68"/>
+  <g transform="translate(735 110)">
+    <g id="paper">
+      <rect x="-63" y="-74" width="120" height="151" rx="8" fill="#a68ada" transform="rotate(-17)"/>
+      <rect x="-60" y="-79" width="120" height="151" rx="8" fill="#ff916f" transform="rotate(-5)"/>
+      <g transform="rotate(9)">
+        <path fill="#fff0cf" d="M-48-83H28L63-48V66Q63 74 55 74H-48Q-56 74-56 66V-75Q-56-83-48-83"/>
+        <path fill="#ffb079" d="M28-83v35h35Z"/>
+        <path stroke="#392c59" stroke-width="9" d="M-38-49h44"/>
+        <path stroke="#aa8392" stroke-width="5" d="M-38-21h81m-81 14h81m-81 14h55"/>
+        <rect x="-38" y="26" width="58" height="28" rx="5" fill="#b83c59"/>
+        <text x="-28" y="46" fill="white" font-size="17" font-weight="bold">PDF</text>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(796 153)">
+    <circle r="33" fill="#251e47"/><circle r="27" fill="#ffaf7f"/>
+    <path d="M-13 0l9 9 18-19" stroke="#39244e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <path fill="#ffdda9" d="M850 66l82-19-42 54-9-24Z"/><path fill="#ed806b" d="M881 77l51-30-43 36-8 12Z"/>
+</g>
+<text x="38" y="42" fill="#ffb899" font-size="15" font-weight="bold" letter-spacing="2.5">02   /   SALESFORCE  +  APEX</text>
+<text x="36" y="99" fill="#fff4dd" font-size="49" font-weight="bold" letter-spacing="-1.8">Open Documents</text>
+<text x="38" y="137" fill="#e8e1f7" font-size="22">Generate a PDF from any Salesforce record.</text>
+<text x="38" y="188" fill="#ffb899" font-size="20" font-weight="bold">Read the setup guide ↗</text>
 </svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="110" viewBox="0 0 960 110">
+<title>Last train across London</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  #train { animation: cross 28s linear infinite; animation-delay:-12s }
+  @keyframes cross { from {transform:translateX(-450px)} to {transform:translateX(970px)} }
+}
+</style>
+<defs>
+  <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#171935"/><stop offset="1" stop-color="#855489"/></linearGradient>
+  <pattern id="windows" width="19" height="14" patternUnits="userSpaceOnUse"><path fill="#f4ae83" d="M2 2h3v4H2zm8 6h4v4h-4Z"/></pattern>
+  <pattern id="arches" width="80" height="36" patternUnits="userSpaceOnUse" y="80"><path fill="#10142d" d="M0 0h80v36H69C69 1 11 1 11 36H0Z"/></pattern>
+  <g id="car">
+    <rect width="100" height="26" rx="5" fill="#f1d9d7"/>
+    <path stroke="#393366" stroke-width="6" d="M0 23h100"/>
+    <path stroke="#df5e65" stroke-width="11" d="M21 2v18M79 2v18"/>
+    <path stroke="#3e3260" stroke-width="10" stroke-dasharray="11 20 16 6 16 20 11" d="M4 10h92"/>
+    <path stroke="#ffcf89" stroke-width="6" stroke-dasharray="9 22 14 8 14 22 9" d="M5 10h90"/>
+  </g>
+  <clipPath id="frame"><rect width="960" height="110" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <path fill="url(#dusk)" d="M0 0h960v110H0z"/>
+  <path stroke="#ffdeb0" stroke-linecap="round" stroke-width="2" d="M34 29h.1m105-12h.1m89 25h.1m65-29h.1m63 14h.1m111 11h.1m58-23h.1m110 8h.1m52 23h.1m52-27h.1m167 10h.1"/>
+  <circle cx="823" cy="38" r="23" fill="#ffda9e"/>
+  <path id="city" d="M0 47h30V31h28v23h20V19h10v-7h11v7h12v43h28V42h41v31h20V53h45V37h31v21h29v10h31V40h26v15h25V23h31v19h28v18h54V38h55v18h21V20h17v40h23V47h34v-8h15v23h42V35h29V24h28v34h28V44h31v26h41V36h25v22h29V17h35v93H0Z"/>
+  <use href="#city" fill="#322951"/><use href="#city" fill="url(#windows)" opacity=".47"/>
+  <g id="train" transform="translate(282 0)">
+    <g transform="translate(0 51)">
+      <path fill="#ed6567" d="M0 25V10Q0 0 14 0H426Q440 0 440 17V25Z"/>
+      <use href="#car" x="15"/><use href="#car" x="118"/><use href="#car" x="221"/><use href="#car" x="324"/>
+      <path stroke="#231e42" stroke-width="8" d="M428 10h11M0 10h10"/>
+      <circle cx="436" cy="20" r="3" fill="#ffe8ab"/>
+    </g>
+  </g>
+  <path stroke="#100f2a" stroke-width="6" d="M0 79h960"/>
+  <path fill="url(#arches)" d="M0 80h960v30H0z"/>
+</g>
+</svg>

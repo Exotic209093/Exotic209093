@@ -1,7 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
-<rect width="144" height="144" rx="30" fill="#211d45"/>
-<g fill="none" stroke-width="8" stroke-linecap="round">
-<path stroke="#a68bff" d="M25 60Q48 12 72 60T119 60"/>
-<path stroke="#ff9986" d="M25 72Q48 24 72 72T119 72"/>
-<path stroke="#ffdb99" d="M25 84Q48 36 72 84T119 84"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title">
+<title id="title">WaveLink · Move records between Salesforce orgs. · Get the extension</title>
+<style>
+  text {font-family:Arial,Helvetica,sans-serif}
+  @media (prefers-reduced-motion: no-preference) {
+    #data { animation: transfer 2s linear infinite }
+    @keyframes transfer { to { stroke-dashoffset:-104 } }
+  }
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".5">
+    <stop stop-color="#13152f"/><stop offset=".46" stop-color="#201c43"/><stop offset="1" stop-color="#345c87"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="960" height="220" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="960" height="220" fill="url(#sky)"/>
+  <path fill="#fff5dc" d="M557 38l1 5 5 1-5 1-1 5-1-5-5-1 5-1zM912 25l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  <path stroke="#ffebd8" stroke-linecap="round" stroke-width="2.5" d="M603 22h.1m55 13h.1m126 4h.1m61-18h.1m41 56h.1m-306 35h.1m-71 65h.1"/>
+  <defs>
+    <linearGradient id="ribbon"><stop stop-color="#b39bff" stop-opacity="0"/><stop offset=".35" stop-color="#b39bff"/><stop offset="1" stop-color="#7ff9dd"/></linearGradient>
+    <g id="db">
+      <ellipse rx="67" ry="66" fill="#99fff2" opacity=".08"/>
+      <path d="M-38-31v63a38 14 0 0 0 76 0v-63Z" fill="#202451" stroke="#8eeadf" stroke-width="3"/>
+      <path d="M-38-10a38 14 0 0 0 76 0M-38 11a38 14 0 0 0 76 0" fill="none" stroke="#86bad9" stroke-width="3"/>
+      <ellipse cy="-31" rx="38" ry="14" fill="#91f2de"/>
+      <ellipse cy="-31" rx="25" ry="7" fill="#4796aa"/>
+      <path d="M20-11v.1m0 20v.1m0 21v.1" stroke="#ffcf92" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="url(#ribbon)">
+    <path opacity=".45" d="M455 175C585 175 690 261 791 130S935 55 995 81"/>
+    <path opacity=".45" d="M455 180C585 160 690 257 791 125S935 66 995 93"/>
+    <path opacity=".45" d="M455 185C585 145 690 253 791 120S935 77 995 105"/>
+    <path opacity=".45" d="M455 190C585 130 690 249 791 115S935 88 995 117"/>
+    <path opacity=".45" d="M455 195C585 115 690 245 791 110S935 99 995 129"/>
+    <path opacity=".45" d="M455 200C585 100 690 241 791 105S935 110 995 141"/>
+    <path opacity=".45" d="M455 205C585 85 690 237 791 100S935 121 995 153"/>
+    <path opacity=".45" d="M455 210C585 70 690 233 791 95S935 132 995 165"/>
+    <path opacity=".45" d="M455 215C585 55 690 229 791 90S935 143 995 177"/>
+    <path opacity=".45" d="M455 220C585 40 690 225 791 85S935 154 995 189"/>
+    <path opacity=".45" d="M455 225C585 25 690 221 791 80S935 165 995 201"/>
+    <path opacity=".45" d="M455 230C585 10 690 217 791 75S935 176 995 213"/>
+  </g>
+  <path id="data" d="M607 117C710 5 752 214 862 101" fill="none" stroke="#ffda9b" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 23"/>
+  <use href="#db" x="608" y="119"/><use href="#db" x="861" y="102"/>
+</g>
+<text x="38" y="42" fill="#8cece4" font-size="15" font-weight="bold" letter-spacing="2.5">01   /   CHROME EXTENSION</text>
+<text x="36" y="99" fill="#fff4dd" font-size="49" font-weight="bold" letter-spacing="-1.8">WaveLink</text>
+<text x="38" y="137" fill="#e8e1f7" font-size="22">Move records between Salesforce orgs.</text>
+<text x="38" y="188" fill="#8cece4" font-size="20" font-weight="bold">Get the extension ↗</text>
 </svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="232" viewBox="0 0 320 232">
+<title>Ringsong · One-tap rhythm game</title>
+<defs><radialGradient id="glow" cy=".27" r=".7"><stop stop-color="#f1a4dc" stop-opacity=".26"/><stop offset="1" stop-color="#f1a4dc" stop-opacity="0"/></radialGradient></defs>
+<rect width="320" height="232" rx="16" fill="#191938"/>
+<rect width="320" height="232" rx="16" fill="url(#glow)"/>
+<path fill="#f1a4dc" d="M48 50l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm215 49 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+<path stroke="#efdbf9" stroke-width="3" stroke-linecap="round" d="M77 106h.1M256 44h.1M60 29h.1M284 75h.1"/>
+<g transform="translate(160 77)" fill="none">
+<circle r="56" stroke="#ab7cec" stroke-width="2"/>
+<circle r="42" stroke="#fb9acf" stroke-width="7"/>
+<circle r="24" stroke="#ffbd85" stroke-width="3"/>
+<circle r="7" fill="#ffdc94"/>
+<circle cx="42" r="8" fill="#fff0cb"/><circle cx="-40" cy="-39" r="5" fill="#fff0cb"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="160" y="176" fill="#fff4dd" font-weight="bold" font-size="29">Ringsong</text>
+<text x="160" y="207" fill="#f1a4dc" font-size="21">One-tap rhythm game</text>
+</g>
+</svg>

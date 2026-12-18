@@ -1,8 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
-<rect width="144" height="144" rx="30" fill="#211d45"/>
-<path fill="#ffc285" d="m72 19 46 24-46 25-46-25Z"/>
-<path fill="#e57477" d="m26 43 46 25v56L26 99Z"/><path fill="#784eac" d="m118 43-46 25v56l46-25Z"/>
-<path fill="#ff9c72" d="m26 43 46 25v22l-13-7V72l-11-6v12L26 66Z"/>
-<path fill="#bb75d4" d="M72 68l46-25v20l-11 6v13L95 89V77L72 90Z"/>
-<path fill="#ffdda2" d="m48 43 12-6 12 6-12 6zm33 4 11-6 11 6-11 6Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title">
+<title id="title">ExoCraft · Dig, craft and explore a world in your browser. · Play ExoCraft</title>
+<style>
+  text {font-family:Arial,Helvetica,sans-serif}
+  @media (prefers-reduced-motion: no-preference) {
+    #clouds { animation: drift 14s ease-in-out infinite alternate }
+    @keyframes drift { to { transform: translateX(38px) } }
+  }
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".5">
+    <stop stop-color="#13152f"/><stop offset=".46" stop-color="#201c43"/><stop offset="1" stop-color="#cb677b"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="960" height="220" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="960" height="220" fill="url(#sky)"/>
+  <path fill="#fff5dc" d="M557 38l1 5 5 1-5 1-1 5-1-5-5-1 5-1zM912 25l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  <path stroke="#ffebd8" stroke-linecap="round" stroke-width="2.5" d="M603 22h.1m55 13h.1m126 4h.1m61-18h.1m41 56h.1m-306 35h.1m-71 65h.1"/>
+  <defs>
+    <g id="block">
+      <path fill="#ffc27e" d="M0-24 44-2 0 20-44-2Z"/>
+      <path fill="#ac5174" d="M-44-2 0 20V64L-44 42Z"/>
+      <path fill="#633f77" d="M44-2 0 20V64L44 42Z"/>
+      <path fill="#fc8e62" d="M-44-2 0 20V33L-12 27V34L-22 29V19L-44 8Z"/>
+      <path fill="#c36a85" d="M44-2 0 20V33L14 26V34L24 29V18L44 8Z"/>
+      <path fill="#ffe29b" d="M-23-3l10-5 10 5-10 5zM6 4l10-5 10 5-10 5z"/>
+    </g>
+    <g id="pine">
+      <path fill="#553155" d="M-5 0v-45h10V0Z"/>
+      <path fill="#242044" d="M-28-22v-19h8v-18h8v-19h24v19h8v18h8v19Z"/>
+      <path fill="#545089" d="M-28-22v-19h8v-18h8v-19H0v56Z"/>
+      <path fill="#ffb976" d="M-12-78h24v5h-24zM-20-59h12v5h-12zM-28-41h11v5h-11z"/>
+    </g>
+  </defs>
+  <circle cx="783" cy="87" r="71" fill="#ffb981" opacity=".22"/><circle cx="783" cy="87" r="54" fill="#ffdc95"/>
+  <path id="clouds" fill="#ffb08e" d="M565 78h29V67h44v7h17v9h-90zM797 67h25V56h24v-7h34v11h20v9H797Z"/>
+  <path fill="#643d72" d="M499 220v-28h36v-22h38v-28h32v-25h31V99h33v26h31v19h53v-22h39v-21h31V83h48v33h50V95h39v125Z"/>
+  <path fill="#30234f" d="M485 220v-11h57v-18h57v-26h35v-24h55v23h83v-15h56v-14h67v-18h65v103Z"/>
+  <use href="#pine" transform="translate(596 187) scale(.72)"/>
+  <use href="#block" x="656" y="177"/><use href="#block" x="744" y="177"/>
+  <use href="#block" x="832" y="177"/><use href="#block" x="920" y="177"/>
+  <use href="#block" x="612" y="199"/><use href="#block" x="700" y="199"/>
+  <use href="#block" x="788" y="199"/><use href="#block" x="876" y="199"/>
+  <use href="#block" x="700" y="155"/><use href="#pine" x="700" y="154"/>
+  <use href="#block" x="876" y="155"/><use href="#pine" transform="translate(874 154) scale(.8)"/>
+  <use href="#block" x="964" y="155"/><use href="#pine" x="936" y="151"/>
+</g>
+<text x="38" y="42" fill="#ffda85" font-size="15" font-weight="bold" letter-spacing="2.5">03   /   JAVASCRIPT  +  THREE.JS</text>
+<text x="36" y="99" fill="#fff4dd" font-size="49" font-weight="bold" letter-spacing="-1.8">ExoCraft</text>
+<text x="38" y="137" fill="#e8e1f7" font-size="22">Dig, craft and explore a world in your browser.</text>
+<text x="38" y="188" fill="#ffda85" font-size="20" font-weight="bold">Play ExoCraft ↗</text>
 </svg>
