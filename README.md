@@ -1,48 +1,48 @@
-<!-- James Collard · GitHub profile. Header lives in assets/header.svg (handles light and dark itself). -->
+![James Collard · Solutions Engineer · London, UK](https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/header.svg)
 
-<img src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/header.svg" width="100%" alt="James Collard, Solutions Engineer in London. Salesforce, TypeScript and Rust." />
+I build Salesforce tools at [Apex Infinity Solutions](https://apexinfinitysolutions.com/). Most days I’m writing Apex, building Lightning Web Components or figuring out how to move thousands of records without losing the relationships between them.
 
-I'm a Solutions Engineer in London. My day job is Salesforce: Apex, Lightning Web Components
-and integrations with the systems around it. Outside that I build full products end to end,
-from Chrome extensions and Electron apps to a document render engine in Rust,
-and I ship them to real users.
+After hours, I’m usually working on a different kind of problem. Lately it’s been **how much data can I fit on a disk?** Before that it was **how do I get sunlight into a cave?**
 
-## Experience
+[Portfolio](https://james-c.app/) · [LinkedIn](https://www.linkedin.com/in/james-collard-6b925a313/) · [All repositories](https://github.com/Exotic209093?tab=repositories)
 
-**Solutions Engineer** at [Apex Infinity Solutions](https://apexinfinitysolutions.com/), a UK Salesforce partner.
-I build and fix Salesforce solutions for clients: Apex, Lightning Web Components and integrations,
-from implementation through to ongoing support.
+## Three things you can try
 
-## What I do
+<table>
+<tr>
+<td width="100" align="center"><img src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/wavelink.svg" width="76" alt=""></td>
+<td>
 
-- **Salesforce development:** Apex, LWC, SOQL, Bulk and REST APIs, org-to-org data migration.
-- **Product engineering:** TypeScript and React front ends, Node and Electron, browser extensions.
-- **Systems work:** Rust and C++ where performance matters, such as layout engines and game-server plugins.
+**[WaveLink](https://github.com/Exotic209093/WaveLink)** · TypeScript
 
-## Selected work
+Move records between Salesforce orgs from Chrome. WaveLink remaps IDs so a contact stays linked to the right account. [Get the extension ↗](https://chromewebstore.google.com/detail/wavelink/ccknhhibbedolfnbgnenomdohlmojblo)
 
-| Project | What it is | Built with |
-|---|---|---|
-| [WaveLink](https://github.com/Exotic209093/WaveLink) | Chrome extension for moving data in and out of Salesforce: SOQL exports, Bulk API imports, scheduled snapshots, org-to-org migration with ID remapping. [Live on the Chrome Web Store](https://chromewebstore.google.com/detail/wavelink/ccknhhibbedolfnbgnenomdohlmojblo). | TypeScript, Chrome APIs, Salesforce APIs |
-| [Flux Terminal](https://github.com/Exotic209093/Flux-Terminal) | Desktop terminal built on ConPTY, with live dashboards, theming and a scrubbable session timeline. [Releases](https://github.com/Exotic209093/Flux-Terminal/releases). | Electron, React, xterm.js |
-| [Infinite Idea](https://github.com/Exotic209093/Infinity-Idea) | Client-side canvas for client-facing documents, with diagrams and template blocks, exporting to PDF, PNG and SVG. [Try it](https://infinity-idea.vercel.app). | Next.js, tldraw |
-| [ExoCraft](https://github.com/Exotic209093/ExoCraft) | Voxel sandbox in the browser: procedural terrain, lighting, crafting and mobs. [Play](https://exo-craft.vercel.app). | Three.js, Vite |
-| [File Insights](https://github.com/Exotic209093/File-Insights) | Local file metadata viewer and editor covering EXIF, audio tags, PDFs and checksums. | Python |
+</td>
+</tr>
+<tr>
+<td width="100" align="center"><img src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/documents.svg" width="76" alt=""></td>
+<td>
 
-**Currently building (private):** [Galacia Vault](https://galacia.app/galacia-vault/), a Salesforce file
-workspace that keeps files in customer-owned cloud storage, and **Docify**, a Rust engine that renders
-HTML/CSS straight to PDF (including PDF/UA and PDF/A), PNG, SVG and DOCX without a browser.
+**[Open Documents](https://github.com/Exotic209093/open-documents)** · Apex
 
-Also on GitHub: C++ game-server plugins ([ExoAntiCheat](https://github.com/Exotic209093/ExoAntiCheat),
-[ExoTribeScore](https://github.com/Exotic209093/ExoTribeScore)), a
-[tower defence game](https://github.com/Exotic209093/BloonsTD6) in plain TypeScript, and my
-[portfolio site](https://github.com/Exotic209093/James-Portfolio).
+Turn a Salesforce record into a PDF. Design an HTML template once, then generate a quote from a button, a Flow or a batch job. [Read the setup guide ↗](https://github.com/Exotic209093/open-documents/blob/main/docs/admin-guide.md)
 
-## Tech
+</td>
+</tr>
+<tr>
+<td width="100" align="center"><img src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/exocraft.svg" width="76" alt=""></td>
+<td>
 
-**Languages:** TypeScript, JavaScript, Apex, Rust, C++, Python<br>
-**Platforms and tools:** Salesforce, React, Next.js, Node.js, Electron, Git, GitHub Actions
+**[ExoCraft](https://github.com/Exotic209093/ExoCraft)** · JavaScript + Three.js
 
-## Get in touch
+Explore a world generated in your browser. Dig through a hillside and watch the light spread through the opening. [Play ExoCraft ↗](https://exo-craft.vercel.app/)
 
-[LinkedIn](https://www.linkedin.com/in/james-collard-6b925a313/) · [Portfolio](https://james-c.app) · [galacia.app](https://galacia.app)
+</td>
+</tr>
+</table>
+
+## On the workbench
+
+- **[Tenfold](https://github.com/Exotic209093/tenfold)** · I’m exploring whether a Rust filesystem layer can compress everyday files to a tenth of their size while keeping reads and writes fast. That’s the research goal, and it’s still early.
+- **[Flux Terminal](https://github.com/Exotic209093/Flux-Terminal)** · I built a timeline you can scrub through to find the moment a Claude Code session changed direction. [Download a release](https://github.com/Exotic209093/Flux-Terminal/releases)
+- **[Ringsong](https://github.com/Exotic209093/ringsong)** · A rhythm game with one rule. Tap when the rings meet. The browser composes a song for each level in Journey mode.

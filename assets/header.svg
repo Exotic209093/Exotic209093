@@ -1,29 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img"
-     aria-label="James Collard, Solutions Engineer in London. Salesforce, TypeScript and Rust.">
-  <!-- Static header. Colours follow the viewer's light/dark preference via the media query below. -->
-  <style>
-    .bg    { fill: #0d0c0b; }
-    .edge  { stroke: #2a2724; }
-    .rule  { stroke: #3a3632; }
-    .name  { fill: #f3efe9; font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
-    .role  { fill: #e8a33d; font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; font-style: italic; }
-    .meta  { fill: #8b8681; font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
-    @media (prefers-color-scheme: light) {
-      .bg   { fill: #f7f4ef; }
-      .edge { stroke: #ddd6cc; }
-      .rule { stroke: #cfc7bc; }
-      .name { fill: #1a1816; }
-      .role { fill: #96590c; }
-      .meta { fill: #6b655e; }
-    }
-  </style>
-  <rect class="bg" width="1000" height="260" rx="6"/>
-  <rect class="edge" x="0.5" y="0.5" width="999" height="259" rx="6" fill="none"/>
-  <text class="name" x="46" y="112" font-size="80" letter-spacing="-1.5">James Collard</text>
-  <text class="role" x="48" y="168" font-size="40">Solutions Engineer</text>
-  <line class="rule" x1="48" y1="198" x2="952" y2="198"/>
-  <g class="meta" font-size="20" letter-spacing="2">
-    <text x="48" y="234">LONDON, UK</text>
-    <text x="952" y="234" text-anchor="end">SALESFORCE &#183; TYPESCRIPT &#183; RUST</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="388" viewBox="0 0 1200 388" role="img" aria-labelledby="title">
+<title id="title">James Collard · Solutions Engineer · London, UK</title>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    #ferry { animation: sail 54s linear infinite }
+    @keyframes sail { from {transform:translateX(-960px)} to {transform:translateX(410px)} }
+    #wake { animation: shimmer 3s ease-in-out infinite alternate }
+    @keyframes shimmer { to {opacity:.36;transform:translateX(7px)} }
+  }
+</style>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#141536"/><stop offset=".43" stop-color="#583d81"/>
+    <stop offset=".76" stop-color="#e56d83"/><stop offset="1" stop-color="#ffbc75"/>
+  </linearGradient>
+  <linearGradient id="shade">
+    <stop stop-color="#111433"/><stop offset=".34" stop-color="#191738" stop-opacity=".91"/>
+    <stop offset=".7" stop-color="#24163a" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="water" x2="0" y2="1">
+    <stop stop-color="#694582"/><stop offset="1" stop-color="#131632"/>
+  </linearGradient>
+  <pattern id="lights" width="23" height="19" patternUnits="userSpaceOnUse">
+    <path fill="#ffbd86" d="M2 2h4v3H2zM10 2h4v3h-4zM17 10h4v3h-4z"/>
+    <path fill="#976aa0" d="M2 10h4v3H2zM17 2h4v3h-4z"/>
+  </pattern>
+  <path id="star" d="M0-7 1-1 6 0 1 1 0 7-1 1-6 0-1-1Z" fill="#fff4d8"/>
+  <g id="tower">
+    <path fill="#161739" d="M-32 310v-21l8-7V153h-4l7-28 5 24 16-45 16 45 5-24 7 28h-4v129l8 7v21Z"/>
+    <path stroke="#191838" stroke-width="2" d="M0 113V84m-21 50v-17m42 17v-17"/>
+    <path fill="#ff9c71" d="M1 84h17L1 91zM0 108l-14 40h9zm-21 18-6 26h4z"/>
+    <path fill="#443564" d="M-22 154h39v126h-39z"/>
+    <path fill="#242049" d="M-14 154h28v124h-28zM-25 187h50v7h-50zM-25 235h50v7h-50z"/>
+    <path fill="#ffb075" d="M-24 154h3v126h-3zm-3 32h46v2h-46zm0 48h46v2h-46zm8-85h34v2h-34z"/>
+    <path stroke="#ffc487" stroke-width="3" stroke-dasharray="13 5 5 24" d="M-8 158v76m8-76v76m8-76v76"/>
+    <path fill="#100f2c" d="M-11 278v-21q11-25 22 0v21z"/>
+    <path fill="#74527f" d="M-32 290h64v4h-64z"/>
   </g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1200v310H0z"/>
+<circle cx="898" cy="160" r="112" fill="#ff9c82" opacity=".09"/>
+<circle cx="898" cy="160" r="91" fill="#ffb77e" opacity=".14"/>
+<circle cx="898" cy="160" r="76" fill="#ffdc98"/>
+<path fill="#ff987e" opacity=".72" d="M705 138h117l22 5H681zm253-29h131l26 4H936zm-93 93h155l39 6H838zm-255-25h139l22 5H591z"/>
+<use xlink:href="#star" x="655" y="79"/><use xlink:href="#star" x="1032" y="46"/><use xlink:href="#star" x="1153" y="132"/>
+<path stroke="#ffedd7" stroke-width="2.6" stroke-linecap="round" d="M558 38h.1m44 81h.1m92-92h.1m27 86h.1m56-61h.1m70 6h.1m103-27h.1m126 53h.1m42-57h.1m58 30h.1M524 92h.1"/>
+<path fill="#734672" d="M0 310v-75h546v-20h47v41h21v-26h44v-12h31v32h35v-51h23v30h37v-25h38v29h27v-19h20v24h44v-52h18v40h46v-19h62v-19h38v61h38v-19h85v80Z"/>
+<g fill="#362956"><path id="city" d="M0 310v-56h478v-38h55v38h24v-57h31v63h21v-25h17l29-113 12 113h23v31h16v-38h28v31h59v-32h22v29h28v-14h41v29h33v-40h28v-13h17v51h74v-25h24v-34h21v27h23v-68l44-30v92h15v-40h37v119Z"/>
+</g><use xlink:href="#city" fill="url(#lights)" style="fill:url(#lights)" opacity=".5"/>
+<path fill="#1b193c" d="M0 310v-28h515v-23h51v19h21v-12h39v21h68v-12h84v9h290v-16h42v-11h40v-33h50v86Z"/>
+<path fill="url(#shade)" d="M0 0h1200v310H0z"/>
+<!-- Suspension chains and high walkways -->
+<g stroke="#211c47" stroke-width="9"><path id="chains" d="M528 278Q730 273 786 176Q897 348 1008 176Q1064 267 1230 279" fill="none"/></g>
+<use xlink:href="#chains" stroke="#ffb780" style="stroke:#ffb780;stroke-width:2" y="-4"/>
+<path stroke="#292450" stroke-width="3" d="M675 257V277M701 247V277M727 233V277M753 214V277M822 223V277M847 245V277M872 258V277M897 262V277M922 258V277M947 245V277M972 223V277M1042 215V277M1068 235V277M1094 250V277M1120 260V277"/>
+<path stroke="#201c41" stroke-width="13" d="M786 167h222M505 280h695"/>
+<path stroke="#ffba7e" stroke-width="3" d="M786 161h222M505 274h695"/>
+<path stroke="#cb7e81" stroke-width="5" stroke-dasharray="3 6" d="M786 168h222"/>
+<use xlink:href="#tower" x="786"/><use xlink:href="#tower" x="1008"/>
+<path fill="#171635" d="M460 308v-25h31v-23h37v48Z"/><path fill="url(#water)" d="M0 308h1200v80H0z"/>
+<path fill="url(#shade)" d="M0 308h1200v80H0z"/>
+<path stroke="#a170a4" opacity=".56" stroke-width="3" stroke-dasharray="16 22 53 31 8 35" d="M525 317h675M462 335h780M593 355h607M379 379h850"/>
+<path id="wake" stroke="#ffb480" stroke-width="4" d="M827 312h143m-124 7h86m-68 8h89m-113 7h74m-39 7h55m-75 9h49m-14 9h36m-61 10h32m-18 10h25M768 316h24m-15 8h20m196-10h34m-18 10h18m-29 8h12"/>
+<g id="ferry" transform="translate(-240 0)">
+  <path stroke="#ce9bac" stroke-width="2" d="M725 352h171m-142 5h86"/>
+  <path fill="#11132f" d="M795 335h120l-15 16h-96zm18-15h74l10 15h-84zm22-12h26v12h-26z"/>
+  <path stroke="#ffd894" stroke-width="6" stroke-dasharray="7 3" d="M818 328h66m-46-14h19"/>
+  <path stroke="#fd8469" stroke-width="3" d="M799 340h108"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="65" y="118" fill="#ffac83" font-size="19" font-weight="bold" letter-spacing="5">LONDON, UK</text>
+  <text x="60" y="206" fill="#fff5df" font-size="83" font-weight="bold" letter-spacing="-4">James Collard</text>
+  <text x="65" y="260" fill="#ebdaf7" font-size="34">Solutions Engineer</text>
+</g>
 </svg>
