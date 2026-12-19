@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="232" viewBox="0 0 320 232">
+<title>Vastify · Salesforce storage</title>
+<defs><radialGradient id="glow" cy=".27" r=".7"><stop stop-color="#8fe6db" stop-opacity=".26"/><stop offset="1" stop-color="#8fe6db" stop-opacity="0"/></radialGradient></defs>
+<rect width="320" height="232" rx="16" fill="#191938"/>
+<rect width="320" height="232" rx="16" fill="url(#glow)"/>
+<path fill="#8fe6db" d="M48 50l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm215 49 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+<path stroke="#efdbf9" stroke-width="3" stroke-linecap="round" d="M77 106h.1M256 44h.1M60 29h.1M284 75h.1"/>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  #upload { animation: lift 2.8s ease-in-out infinite }
+  @keyframes lift {
+    0%, 100% { transform: translateY(5px) }
+    50% { transform: translateY(-8px) }
+  }
+}
+</style>
+<path d="M125 101h76a27 27 0 0 0 0-54 40 40 0 0 0-76 7 24 24 0 1 0 0 47Z" fill="#416188" stroke="#8fe6db" stroke-width="5"/>
+<path d="M120 88a12 12 0 0 1 4-23" stroke="#bdfff3" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="110" y="111" width="100" height="25" rx="7" fill="#242146" stroke="#ae98ff" stroke-width="3"/>
+<path d="M122 123h25" stroke="#ae98ff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="195" cy="123" r="4" fill="#8fe6db"/>
+<path id="upload" d="M152 99V76h-15l23-24 23 24h-15v23Z" fill="#ffcf91" stroke="#242146" stroke-width="4" stroke-linejoin="round"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="160" y="176" fill="#fff4dd" font-weight="bold" font-size="29">Vastify</text>
+<text x="160" y="207" fill="#8fe6db" font-size="21">Salesforce storage</text>
+</g>
+</svg>
