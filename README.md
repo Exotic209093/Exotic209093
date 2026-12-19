@@ -22,16 +22,16 @@ I build Salesforce tools at [Apex Infinity Solutions](https://apexinfinitysoluti
 
 <p align="center">
   <a href="https://github.com/Exotic209093/tenfold"><img width="32%" src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/tenfold.svg" alt="Tenfold · Storage compression research in Rust"></a>
-  <a href="https://github.com/Exotic209093/Flux-Terminal"><img width="32%" src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/flux.svg" alt="Flux Terminal · Replay a Claude Code session"></a>
-  <a href="https://github.com/Exotic209093/ringsong"><img width="32%" src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/ringsong.svg" alt="Ringsong · A one-tap rhythm game"></a>
+  <a href="https://infinity-idea.vercel.app/"><img width="32%" src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/idea.svg" alt="Infinite Idea · Document canvas"></a>
+  <a href="https://exodex-ark.vercel.app/"><img width="32%" src="https://raw.githubusercontent.com/Exotic209093/Exotic209093/main/assets/exodex.svg" alt="ExoDex Ark · Loot &amp; spawn maps"></a>
 </p>
 
 <details>
 <summary><strong>What I’m exploring in each project</strong></summary>
 
 - **[Tenfold](https://github.com/Exotic209093/tenfold)** · Can a filesystem compress everyday files to a tenth of their size and still feel fast? I’m testing that idea in Rust.
-- **[Flux Terminal](https://github.com/Exotic209093/Flux-Terminal/releases)** · Scrub through a Claude Code session to find the exact command that changed its course.
-- **[Ringsong](https://github.com/Exotic209093/ringsong)** · Tap when two rings meet. The browser composes a new song for each level in Journey mode.
+- **[Infinite Idea](https://github.com/Exotic209093/Infinity-Idea)** · Build diagrams and client documents on a freeform canvas, then export to PDF, PNG or SVG. Everything runs in your browser.
+- **[ExoDex Ark](https://github.com/Exotic209093/exodex-ark)** · Look up an ARK item, compare mission rewards by difficulty or check a map for creature spawns.
 
 </details>
 

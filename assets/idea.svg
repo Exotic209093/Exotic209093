@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="232" viewBox="0 0 320 232">
+<title>Infinite Idea · Document canvas</title>
+<defs><radialGradient id="glow" cy=".27" r=".7"><stop stop-color="#8fe6db" stop-opacity=".26"/><stop offset="1" stop-color="#8fe6db" stop-opacity="0"/></radialGradient></defs>
+<rect width="320" height="232" rx="16" fill="#191938"/>
+<rect width="320" height="232" rx="16" fill="url(#glow)"/>
+<path fill="#8fe6db" d="M48 50l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm215 49 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+<path stroke="#efdbf9" stroke-width="3" stroke-linecap="round" d="M77 106h.1M256 44h.1M60 29h.1M284 75h.1"/>
+<g stroke="#8fe6db" stroke-width="3" fill="none">
+  <rect x="85" y="23" width="150" height="108" rx="10" fill="#181937"/>
+  <path d="M123 56h36q9 0 9 9v26q0 9 9 9h27"/>
+</g>
+<rect x="100" y="41" width="46" height="29" rx="6" fill="#8fe6db"/>
+<path d="M199 79l25 21-25 21-25-21Z" fill="#b097ff"/>
+<path d="M133 83l10 37 6-12 12 12 7-7-12-12 13-5Z" fill="#ffcb92" stroke="#191938" stroke-width="3"/>
+<g fill="#fff4dd">
+  <path d="M80 18h10v10H80zM230 18h10v10h-10zM80 126h10v10H80zM230 126h10v10h-10z"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="160" y="176" fill="#fff4dd" font-weight="bold" font-size="29">Infinite Idea</text>
+<text x="160" y="207" fill="#8fe6db" font-size="21">Document canvas</text>
+</g>
+</svg>
